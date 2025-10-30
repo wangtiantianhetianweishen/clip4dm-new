@@ -1,0 +1,7 @@
+output/
+*.jsonl
+*.pth
+*.bin
+*.h5
+data/
+logs/
